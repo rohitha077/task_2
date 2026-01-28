@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register | Apex UI</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <h2>Create Account</h2>
+      <p class="subtitle">Register to get started</p>
+
+      <form id="registerForm">
+        <div class="form-group">
+          <i class="bi bi-person"></i>
+          <input type="text" id="username" placeholder="Username" required>
+        </div>
+        <small id="userMsg"></small>
+
+        <div class="form-group">
+          <i class="bi bi-envelope"></i>
+          <input type="email" placeholder="Email address" required>
+        </div>
+
+        <div class="form-group">
+          <i class="bi bi-lock"></i>
+          <input type="password" id="pass" placeholder="Password" required>
+          <span onclick="togglePassword('pass')">
+            <i class="bi bi-eye"></i>
+          </span>
+        </div>
+
+        <div class="form-group">
+          <i class="bi bi-lock-fill"></i>
+          <input type="password" id="cpass" placeholder="Confirm password" required>
+        </div>
+
+        <button class="btn-primary">Register</button>
+
+        <p class="switch">
+          Already have an account?
+          <a href="index.html">Login</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
